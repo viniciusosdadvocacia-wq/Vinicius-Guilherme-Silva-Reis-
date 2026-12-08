@@ -1,0 +1,7 @@
+fastapi==0.115.8
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.38
+openai==1.61.1
+twilio==9.4.5
+python-multipart==0.2.1
+python-dotenv==1.0.1
