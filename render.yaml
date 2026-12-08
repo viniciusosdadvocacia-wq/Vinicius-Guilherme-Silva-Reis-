@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: paula-mvp
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_MODEL
+        value: gpt-4o-mini
+      - key: DATABASE_URL
+        value: sqlite:///./paula.db
+      - key: VALIDATE_TWILIO_SIGNATURE
+        value: false
+      - key: ADMIN_TOKEN
+        generateValue: true
